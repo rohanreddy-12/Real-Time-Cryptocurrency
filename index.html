@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real-Time Cryptocurrency Dashboard - Track live crypto prices">
+    <title>Real-Time Cryptocurrency Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Real-Time Cryptocurrency Dashboard</h1>
+            <p class="header__subtitle">Live market data powered by CoinLore API</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="dashboard-controls">
+                <button id="refreshBtn" class="btn btn--primary" aria-label="Refresh data">
+                    <span class="btn__icon">↻</span>
+                    <span class="btn__text">Refresh</span>
+                </button>
+                <div class="last-updated" id="lastUpdated">
+                    Last updated: <span id="updateTime">--</span>
+                </div>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="loading__spinner"></div>
+                <p class="loading__text">Loading cryptocurrency data...</p>
+            </div>
+
+            <div class="error" id="error" role="alert" aria-live="polite" style="display: none;">
+                <p class="error__message" id="errorMessage"></p>
+                <button class="btn btn--secondary" id="retryBtn">Retry</button>
+            </div>
+
+            <div class="crypto-grid" id="cryptoGrid" role="region" aria-label="Cryptocurrency prices">
+                <!-- Dynamic crypto cards will be inserted here -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">
+                Data provided by <a href="https://www.coinlore.com" target="_blank" rel="noopener noreferrer">CoinLore</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
