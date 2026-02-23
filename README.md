@@ -72,6 +72,5 @@ This project uses the [CoinGecko Public API](https://www.coingecko.com/en/api) w
 - Adapts to different screen sizes
 - Touch-friendly buttons
 
-## License
 
-This project is open source and available for educational purposes.
+
